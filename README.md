@@ -1,42 +1,68 @@
 # James Brewton
 
-### Software Engineer | Backend Systems | AI Engineering | Cloud Infrastructure
+### Software Engineer | Application Development | CRM & Business Software | Systems Engineering
 
-I design and build software systems across enterprise AI, distributed processing, financial transaction infrastructure, cloud observability, deployment automation, search, multi-tenant SaaS, and developer tooling.
+**Henderson, TX** - Tyler-Jacksonville Area
 
-My engineering work focuses on reliable backend services, API design, data architecture, asynchronous processing, access control, system observability, and the practical challenges that appear under concurrency and partial failure.
+## Professional Summary
 
-## Technical focus
+Software engineer with hands-on industry experience across remote software engineering, CRM and business software development, and in-person systems infrastructure. Proven ability to take complex applications from initial concept to working products, including independently designing and building a CRM and invoicing platform and leading technical development on a utility permitting platform.
 
-- **Languages:** Python, Go, TypeScript, JavaScript, SQL
-- **Backend:** FastAPI, REST APIs, asynchronous workers, webhooks
-- **Frontend:** React, Next.js, TypeScript
-- **Data:** PostgreSQL, pgvector, Redis, full-text search
-- **AI:** LLM integrations, retrieval-augmented generation (RAG), semantic retrieval, AI evaluation
-- **Infrastructure:** AWS, Docker, Kubernetes, GitHub Actions, Prometheus, Grafana
-- **Engineering:** multi-tenant authorization, idempotency, retries, failure recovery, observability, performance testing
+Solution-oriented problem solver combining strong analytical thinking, rapid technical adaptability, and practical hardware, networking, and operating systems expertise.
 
-## Selected engineering projects
+## Professional Experience
 
-| Project | Repository | What it demonstrates |
-|---|---|---|
-| **Atlas** | [atlas-ai-platform](https://github.com/brewtonjames/atlas-ai-platform) | Multi-tenant document intelligence, RAG, semantic retrieval, and source citations |
-| **Pulse** | [pulse-distributed-task-engine](https://github.com/brewtonjames/pulse-distributed-task-engine) | Distributed workers, task scheduling, retries, and failure recovery |
-| **Ledger** | [ledger-payment-infrastructure](https://github.com/brewtonjames/ledger-payment-infrastructure) | Simulated payment workflows, double-entry accounting, idempotency, and reconciliation |
-| **Sentinel** | [sentinel-cloud-observability](https://github.com/brewtonjames/sentinel-cloud-observability) | Service telemetry, health monitoring, alerting, and incident diagnosis |
-| **Launchpad** | [launchpad-deployment-platform](https://github.com/brewtonjames/launchpad-deployment-platform) | Build pipelines, release orchestration, deployment safety, and rollback |
-| **SearchCore** | [searchcore-engine](https://github.com/brewtonjames/searchcore-engine) | Document indexing, ranking, filtering, caching, and search performance |
-| **WorkOS** | [workos-enterprise-platform](https://github.com/brewtonjames/workos-enterprise-platform) | Enterprise SaaS, tenant isolation, RBAC, audit logs, and subscription workflows |
-| **CodePilot** | [codepilot-ai-reviewer](https://github.com/brewtonjames/codepilot-ai-reviewer) | AI-assisted code review, security analysis, evaluation, and human approval |
+### Software Engineer
+**Two Barrels LLC** - Remote | 2024-Present
 
-## Engineering approach
+- Develop, maintain, and improve software solutions within a distributed, remote engineering environment.
+- Diagnose technical issues, implement reliable fixes, and contribute across full-lifecycle software engineering projects.
+- Collaborate closely with a remote engineering team to build and refine business-focused software applications.
 
-I focus on making systems understandable, testable, secure, and observable. I document architecture choices, validate important failure paths, and use measured evidence rather than unsupported performance claims.
+### Information Technology Specialist / Software Engineer
+**TechServ Engineering** - Tyler, TX | Aug 2022-Nov 2024
+
+- Played a leading role in developing and improving TechServ's proprietary Joint Use Maintenance Platform, completing the majority of technical development to streamline permitting operations.
+- Diagnosed computer hardware, operating system, and software issues across workstations while delivering hands-on technical troubleshooting.
+- Executed system setups, software installations, and network connectivity configurations in an in-person engineering environment.
+
+## Software Projects
+
+### Northstar - CRM & Invoicing Platform
+**Associated with Two Barrels LLC** | Jul 2024-Jan 2025 & Jan 2026-Nov 2026
+
+- Independently designed and developed a CRM and invoicing application from concept to a working product to streamline customer management, organize client records, and simplify invoicing workflows.
+- Took full ownership of the development lifecycle, building core business operations features and refining functionality and user experience across iterations.
+
+### Utility Project - Joint Use Maintenance Platform
+**Associated with TechServ Engineering** | Dec 2022-Apr 2023
+
+- Played a leading role in developing and improving TechServ's proprietary Joint Use Maintenance Platform, completing the majority of the project's technical work.
+- Took ownership of key development tasks, resolved complex technical challenges, and enhanced platform capabilities to support client needs and streamline permitting operations.
+
+## Technical Skills & Core Competencies
+
+- **Software & systems:** Application development, CRM and business software, software systems engineering, debugging, and competitive coding
+- **Development tools & data:** GitHub Copilot, Replit Agent, databases, and spreadsheet modeling
+- **Operating systems & software:** Windows and multi-OS installation, software deployment, and system configuration
+- **Hardware & networking:** Custom desktop computer assembly and configuration, hardware diagnostics, router and Wi-Fi configuration, and printer installation and troubleshooting
+
+## Education & Community Leadership
+
+### High School Diploma
+**Acellus Academy** - Graduated 2022
+
+- Early high school graduate
+- Completed coursework in databases and spreadsheets
+- Competed in school coding competitions
+
+### STEM Mentor
+**FIRST in Texas** - Volunteer | Jun 2023-Feb 2024
+
+- Mentored students in science, technology, engineering, and programming
+- Introduced fundamental coding concepts and hands-on problem-solving
 
 ## Contact
 
+- **Location:** Henderson, TX - Tyler-Jacksonville Area
 - **Email:** brewtonjames2006@gmail.com
-- **Portfolio:** Portfolio website in development
-- **Location:** United States - Remote
-
-<!-- Keep the links aligned with the actual public repository names. Update project descriptions when the implementation changes. -->
